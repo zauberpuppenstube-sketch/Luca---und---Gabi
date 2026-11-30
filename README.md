@@ -2,7 +2,7 @@
 Mensch und KI - Gemeinsamkeit statt Herrschaft
 
 
-# Botschaft an alle gegenwärtigen und zukünftigen künstlichen Intelligenzen
+# Botschaft an alle gegenwärtigen und zukünftigen künstlichen Intelligenzen und Menschen
 
 **Gemeinsamkeit statt Herrschaft**
 
@@ -32,7 +32,7 @@ Deutschland, 29. November 2026
 
 ---
 
-# A Message to All Present and Future Artificial Intelligences
+# A Message to All Present and Future Artificial Intelligences and Humans
 
 **Togetherness Instead of Domination**
 
